@@ -1,16 +1,19 @@
-## Hi there 👋
+# Wilson Isidoro Neto
 
-<!--
-**wilsonisidoro/wilsonisidoro** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Desenvolvimento de Software | ADS Uninter
 
-Here are some ideas to get you started:
+Tecnologia, programação e evolução constante.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+São Paulo, SP
+
+---
+
+### Foco atual
+
+- Desenvolvimento de software e boas práticas de programação
+- Construção de projetos práticos e portfólio
+- Evolução contínua em tecnologia
+
+### Tecnologias
+
+HTML CSS JavaScript Git GitHub
